@@ -1,0 +1,16 @@
+<h3> MODIFICAR AUTO </h3>
+
+<form action="" method="POST">
+    {% csrf_token %}
+
+    <label for="{{ form.stock.id_for_label }}"> STOCK </label> <br>
+    {{ form.stock }}
+    <br>
+
+    <label for="{{ form.price.id_for_label }}"> PRECIO </label> <br>
+    {{ form.price }}
+    <br>
+
+    <button> MODIFICAR AUTO </button>
+
+</form>

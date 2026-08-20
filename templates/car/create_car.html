@@ -1,0 +1,56 @@
+<h3> NUEVO AUTO A LA VENTA </h3>
+
+<form action="" method="POST">
+    {% csrf_token %}
+
+    <label for="{{ form.brand.id_for_label }}"> MARCA DEL AUTO </label> <br>
+    {{ form.brand }}
+    <br>
+
+    <label for="{{ form.model.id_for_label }}"> MODELO </label> <br>
+    {{ form.model }}
+    <br>
+
+    <label for="{{ form.description.id_for_label }}"> DESCRIPCION </label> <br>
+    {{ form.description }}
+    <br>
+
+    <label for="{{ form.motor.id_for_label }}"> MOTOR </label> <br>
+    {{ form.motor }}
+    <br>
+
+    <label for="{{ form.dimenssion.id_for_label }}"> DIMENSIONES </label> <br>
+    {{ form.dimenssion }}
+    <br>
+
+    <label for="{{ form.weight.id_for_label }}"> PESO </label> <br>
+    {{ form.weight }}
+    <br>
+
+    <label for="{{ form.tank.id_for_label }}"> MALETERO </label> <br>
+    {{ form.tank }}
+    <br>
+
+    <label for="{{ form.consumption.id_for_label }}"> CONSUMO </label> <br>
+    {{ form.consumption }}
+    <br>
+
+    <label for="{{ form.external_color.id_for_label }}"> COLOR EXTERNO </label> <br>
+    {{ form.external_color }}
+    <br>
+
+    <label for="{{ form.internal_color.id_for_label }}"> COLOR INTERNO </label> <br>
+    {{ form.internal_color }}
+    <br>
+
+    <label for="{{ form.stock.id_for_label }}"> STOCK </label> <br>
+    {{ form.stock }}
+    <br>
+
+    <label for="{{ form.price.id_for_label }}"> PRECIO </label> <br>
+    {{ form.price }}
+    <br>
+
+    <button> CREAR AUTO </button>
+
+</form>

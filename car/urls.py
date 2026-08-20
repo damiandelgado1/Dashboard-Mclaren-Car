@@ -10,6 +10,6 @@ urlpatterns = [
     path('detail/<int:pk>/', DetailCar.as_view(), name="detail_car"),
     path('create/', CreateCar.as_view(), name="create_car"),
     path('modify/<int:pk>/', ModifyCar.as_view(), name="modify_car"),
-    path('delete/', DeleteCar.as_view(), name="delete_car"),
+    path('delete/<int:pk>/', DeleteCar.as_view(), name="delete_car"),
     path('admin/', admin.site.urls),
 ]

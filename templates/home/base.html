@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Dashboard de Mclaren </title>
+</head>
+<body>
+    <!-- Name of Dashboard and Action to Create Car -->
+    <header>
+        {% comment %} <img src=""> {% endcomment %}
+
+        <label> BUSCAR AUTO A LA VENTA </label> <br>
+        <input type="text"> <button> Buscar </button>
+
+        <nav>
+            <a href="{% url 'car:create_car' %}"> NUEVO AUTO A LA VENTA </a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h3> AUTOS A LA VENTA </h3>
+
+        {% include 'car/list_car.html' %}
+    </main>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<nav>
+    <a href="{% url 'home' %}"> VOLVER ATRAS </a>
+</nav>
+
+<article>
+    <h3> {{ car.brand }} {{ car.model }} </h3>
+
+    <a href="{% url 'car:modify_car' car.pk %}"> MODIFICAR AUTO </a>
+    <a href="{% url 'car:delete_car' car.pk %}"> ELIMINAR AUTO </a>
+
+    <p> DESCRIPCION <br>
+        {{ car.description }}
+    </p>
+
+    <p> INTERIOR <br>
+        <img src="">
+    </p>
+
+    <p> ESPECIFICACIONES </p>
+    <p> MARCA {{ car.brand }} </p>
+    <p> MODELO {{ car.model }} </p>
+    <p> MOTOR {{ car.motor }} </p>
+    <p> DIMENSIONES {{ car.dimenssion }} </p>
+    <p> PESO {{ car.weight }} </p>
+    <p> MALETERO {{ car.tank }} </p>
+    <p> CONSUMO {{ car.consumption }} </p>
+    <p> COLOR EXTERNO {{ car.external_color }} </p>
+    <p> COLOR INTERNO {{ car.internal_color }} </p>
+
+    <p> STOCK {{ car.stock }} </p>
+    <p> PRECIO {{ car.price }} </p>
+</article>
