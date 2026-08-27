@@ -1,0 +1,161 @@
+body {
+    font-family: "Archivo Black", sans-serif;
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+}
+
+.car-search {
+    margin: 100px 10px;
+    margin-left: 50px;
+    text-align: left;
+}
+
+.search-car {
+    border: 1px solid black;
+    border-radius: 0px;
+    width: 700px;
+    height: 30px;
+}
+
+.search {
+    background-color: #FF8000;
+    border: none;
+    color: white;
+    font-size: 17px;
+    padding: 7px;
+    position: relative;
+    top: 1px;
+    right: 5px;
+}
+
+.return {
+    color: black;
+    position: relative;
+    top: 30px;
+    right: 500px;
+    text-decoration: none;
+}
+
+.create-car {
+    background-color: #FF8000;
+    color: white;
+    padding: 10px;
+    position: relative;
+    left: 430px;
+    bottom: 130px;
+    text-decoration: none;
+}
+
+.display-car {
+    position: relative;
+    bottom: 50px;
+}
+
+.cars {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 50px;
+}
+
+.car {
+    border: 2px solid black;
+    max-width: 330px;
+    max-height: 725px;
+    margin: 10px;
+    padding: 10px;
+    padding-bottom: 25px;
+    width: 100%;
+    height: 100%;
+}
+
+.car:hover {
+    border: 2px solid #FF8000;
+}
+
+.data-car {
+    text-align: left;
+}
+
+.detail-car {
+    background-color: #FF8000;
+    color: white;
+    padding: 8px;
+    text-decoration: none;
+}
+
+.information-car {
+    margin: 30px;
+    margin-left: 450px;
+    text-align: left;
+}
+
+.modify-car {
+    background-color: #FF8000;
+    color: white;
+    margin-top: 30px;
+    padding: 10px;
+    position: relative;
+    right: 10px;
+    text-decoration: none;
+}
+
+.delete-car {
+    background-color: #FF8000;
+    color: white;
+    margin-top: 30px;
+    padding: 10px;
+    position: relative;
+    left: 10px;
+    text-decoration: none;
+}
+
+.specification-car {
+    border-bottom: 2px solid #FF8000;
+    max-width: 450px;
+    width: 100%;
+}
+
+.new-car {
+    margin-left: 520px;
+    text-align: left;
+}
+
+.create {
+    background-color: #FF8000;
+    border: none;
+    color: white;
+    position: relative;
+    top: 10px;
+    padding: 10px;
+}
+
+.car-modify {
+    margin-left: 520px;
+    text-align: left;
+}
+
+.modify {
+    background-color: #FF8000;
+    border: none;
+    color: white;
+    padding: 10px;
+    position: relative;
+    top: 10px;
+}
+
+.car-delete {
+    margin-left: 520px;
+    text-align: left;
+}
+
+.delete {
+    background-color: #FF8000;
+    border: none;
+    color: white;
+    padding: 10px;
+    position: relative;
+    top: 10px;
+    left: 100px;
+}

@@ -1,6 +1,13 @@
+{% load static %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+
 <h3> NUEVO AUTO A LA VENTA </h3>
 
-<form action="" method="POST">
+<form action="" method="POST" class="new-car">
     {% csrf_token %}
 
     <label for="{{ form.brand.id_for_label }}"> MARCA DEL AUTO </label> <br>
@@ -51,6 +58,6 @@
     {{ form.price }}
     <br>
 
-    <button> CREAR AUTO </button>
+    <button class="create"> CREAR AUTO </button>
 
 </form>
