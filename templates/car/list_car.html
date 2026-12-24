@@ -4,16 +4,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
 
-
 <section class="cars">
 
     {% for car in cars %}
 
         <article class="car">
             <img src="">
-            <h3> {{ car.brand }} {{ car.model }} </h3>
-            <p class="data-car"> Stock: {{ car.stock }} </p>
-            <p class="data-car"> Precio: {{ car.price }} </p>
+            <h3 class="name-car"> {{ car.brand }} {{ car.model }} </h3>
+            <p> Stock: {{ car.stock }} </p>
+            <p> Precio: {{ car.price }} USD </p>
             <a href="{% url 'car:detail_car' car.pk %}" class="detail-car"> VER MAS </a>
         </article>
 

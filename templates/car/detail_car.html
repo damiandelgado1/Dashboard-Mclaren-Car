@@ -3,39 +3,44 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
+<title> Informacion del Auto {{ car.brand }} {{ car.model }} </title>
 
-
-<nav>
-    <a href="{% url 'home' %}" class="return"> VOLVER ATRAS </a>
+<nav class="back-home">
+    <a href="{% url 'home' %}" class="back"> VOLVER ATRAS </a>
 </nav>
 
-<article>
-    <h3 class="name-car"> {{ car.brand }} {{ car.model }} </h3>
+<article class="car-information">
+    <h1 class="name-car"> {{ car.brand }} {{ car.model }} </h1>
 
-    <a href="{% url 'car:modify_car' car.pk %}" class="modify-car"> MODIFICAR AUTO </a>
-    <a href="{% url 'car:delete_car' car.pk %}" class="delete-car"> ELIMINAR AUTO </a>
+    <nav class="manage-car">
+        <a href="{% url 'car:modify_car' car.pk %}" class="car-update"> MODIFICAR AUTO </a>
+        <a href="{% url 'car:delete_car' car.pk %}" class="car-remove"> ELIMINAR AUTO </a>
+    </nav>
 
-    <p class="information-car"> DESCRIPCION <br>
-        {{ car.description }}
-    </p>
-
-    <p class="information-car"> INTERIOR <br>
-        <img src="">
-    </p>
-
-    <div class="information-car">
-        <p> ESPECIFICACIONES </p>
-        <p class="specification-car"> MARCA {{ car.brand }} </p>
-        <p class="specification-car"> MODELO {{ car.model }} </p>
-        <p class="specification-car"> MOTOR {{ car.motor }} </p>
-        <p class="specification-car"> DIMENSIONES {{ car.dimenssion }} </p>
-        <p class="specification-car"> PESO {{ car.weight }} </p>
-        <p class="specification-car"> MALETERO {{ car.tank }} </p>
-        <p class="specification-car"> CONSUMO {{ car.consumption }} </p>
-        <p class="specification-car"> COLOR EXTERNO {{ car.external_color }} </p>
-        <p class="specification-car"> COLOR INTERNO {{ car.internal_color }} </p>
+    <h2 class="car-description"> DESCRIPCION </h2>
+    <p class="description-car"> {{ car.description }} </p>
+    <br>
+        
+    <h2 class="car-interior"> INTERIOR </h2>
+    {% comment %} <img src=""> {% endcomment %}
+    <br>
+    
+    <div class="car-specification">
+        <h2 class="specification-car"> ESPECIFICACIONES </h2>
+        <p class="specification"> MARCA {{ car.brand }} </p>
+        <p class="specification"> MODELO {{ car.model }} </p>
+        <p class="specification"> MOTOR {{ car.motor }} </p>
+        <p class="specification"> DIMENSIONES {{ car.dimenssion }} </p>
+        <p class="specification"> PESO {{ car.weight }} </p>
+        <p class="specification"> MALETERO {{ car.tank }} </p>
+        <p class="specification"> CONSUMO {{ car.consumption }} </p>
+        <p class="specification"> COLOR EXTERNO {{ car.external_color }} </p>
+        <p class="specification"> COLOR INTERNO {{ car.internal_color }} </p>
+        <p class="specification"> STOCK {{ car.stock }} </p>
     </div>
-
-    <p class="avalability-car"> STOCK {{ car.stock }} </p>
-    <p class="avalability-car"> PRECIO {{ car.price }} </p>
+    <br>
+    
+    <div class="car-price">
+        <p class="price-car"> PRECIO {{ car.price }} USD </p>
+    </div>
 </article>

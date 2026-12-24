@@ -3,9 +3,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
+<title> Modificar Auto {{ car.brand }} {{ car.model }} </title>
 
-
-<h3> MODIFICAR AUTO </h3>
+<h1 class="update-car"> MODIFICAR AUTO {{ car.brand }} {{ car.model }} </h1>
 
 <form action="" method="POST" class="car-modify">
     {% csrf_token %}
@@ -18,6 +18,5 @@
     {{ form.price }}
     <br>
 
-    <button class="modify"> MODIFICAR AUTO </button>
-
+    <button class="modify-car"> MODIFICAR AUTO </button>
 </form>

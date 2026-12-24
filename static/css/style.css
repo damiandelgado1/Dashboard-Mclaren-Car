@@ -1,3 +1,7 @@
+/* ==================================================
+Componentes reutilizados en todo el proyecto.
+================================================== */
+
 body {
     font-family: "Archivo Black", sans-serif;
     margin: 0px;
@@ -5,157 +9,383 @@ body {
     text-align: center;
 }
 
+.dashboard-header {
+    align-items: center;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    margin: 10px;
+}
+
+.dashboard-name {
+    grid-column: 1;
+    justify-content: start;
+    font-size: 32px;
+    margin: 0;
+    padding: 0;
+}
+
+.dashboard-logo {
+    grid-column: 2;
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    .dashboard-header {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .dashboard-title {
+        grid-column: 1;
+        font-size: 24px;
+        justify-self: center;
+    }
+
+    .dashboard-logo {
+        grid-column: 1;
+        width: 150px;
+    }
+}
+
+.back-home {
+    display: flex;
+    justify-content: flex-start;
+    margin: 30px;
+}
+
+.back {
+    color: black;
+    text-decoration: none;
+}
+
+/* ==================================================
+home/home.html
+================================================== */
+
+.search-cars {
+    align-items: flex-end;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+    margin: 50px;
+}
+
 .car-search {
-    margin: 100px 10px;
-    margin-left: 50px;
+    display: flex;
+    flex: 1 1 500px;
+    flex-direction: column;
+    margin: 0;
+    min-width: 0;
+    width: 100%;
     text-align: left;
 }
 
+.search-container {
+    display: flex;
+    width: 100%;
+}
+
 .search-car {
+    box-sizing: border-box;
     border: 1px solid black;
-    border-radius: 0px;
-    width: 700px;
-    height: 30px;
+    flex: 1;
+    min-width: 0;
+    height: 35px;
+    padding: 5px;
 }
 
 .search {
     background-color: #FF8000;
     border: none;
     color: white;
-    font-size: 17px;
-    padding: 7px;
-    position: relative;
-    top: 1px;
-    right: 5px;
+    font-size: 20px;
+    padding: 5px 15px;
+    cursor: pointer;
 }
 
-.return {
-    color: black;
-    position: relative;
-    top: 30px;
-    right: 500px;
-    text-decoration: none;
+@media (max-width: 500px) {
+    .car-search {
+        margin: 20px;
+        width: 100%;
+    }
+
+    .search {
+        font-size: 16px;
+        padding: 5px 10px;
+    }
 }
 
-.create-car {
+.car-new {
+    align-items: center;
     background-color: #FF8000;
+    box-sizing: border-box;
     color: white;
+    display: flex;
+    flex-shrink: 0;
+    font-size: 16px;
+    height: 35px;
+    justify-content: center;
     padding: 10px;
-    position: relative;
-    left: 430px;
-    bottom: 130px;
     text-decoration: none;
 }
+
+/* ==================================================
+car/list_car.html
+================================================== */
 
 .display-car {
-    position: relative;
-    bottom: 50px;
+    margin: 0 auto;
 }
 
 .cars {
-    display: flex;
-    flex-wrap: wrap;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+    gap: 30px;
     justify-content: center;
-    margin: 50px;
+    margin: 30px auto 50px;
+    margin-bottom: 50px;
+    max-width: 1080px;
+    width: 100%;
+    padding: 20px;
 }
 
 .car {
     border: 2px solid black;
-    max-width: 330px;
-    max-height: 725px;
-    margin: 10px;
-    padding: 10px;
-    padding-bottom: 25px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    max-width: 320px;
     width: 100%;
-    height: 100%;
+    height: 380px;
+    padding: 20px;
+    text-align: left;
 }
 
 .car:hover {
     border: 2px solid #FF8000;
 }
 
-.data-car {
-    text-align: left;
+/* Dos columnas */
+@media (max-width: 1060px) {
+    .cars {
+        grid-template-columns: repeat(2, 320px);
+    }
+}
+
+/* Una columna */
+@media (max-width: 730px) {
+    .cars {
+        grid-template-columns: minmax(0, 320px);
+    }
+}
+
+.name-car {
+    font-size: 20px;
+    text-align: center;
 }
 
 .detail-car {
+    align-self: center;
     background-color: #FF8000;
     color: white;
-    padding: 8px;
+    font-size: 16px;
+    font-family: "Archivo Black", sans-serif;
+    margin-top: auto;
+    padding: 10px;
+    text-align: center;
     text-decoration: none;
 }
 
-.information-car {
+/* ==================================================
+car/detail_car.html
+================================================== */
+
+.car-information {
+    box-sizing: border-box;
+    margin: 0 auto;
+    max-width: 500px;
+    width: 100%;
+    padding: 20px;
+    text-align: left;
+}
+
+.name-car {
+    font-size: 24px;
+}
+
+.manage-car {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
     margin: 30px;
-    margin-left: 450px;
+}
+
+@media (max-width: 600px) {
+    .manage-car {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.car-update {
+    background-color: #FF8000;
+    color: white;
+    font-size: 16px;
+    padding: 10px;
+    text-decoration: none;
+}
+
+.car-remove {
+    background-color: #FF8000;
+    color: white;
+    font-size: 16px;
+    padding: 10px;
+    text-decoration: none;
+}
+
+.car-description {
+    font-size: 20px;
+}
+
+.description-car {
+    font-size: 16px;
+}
+
+.car-interior {
+    font-size: 20px;
+}
+
+.car-specification {
+    margin: 0 auto;
+    max-width: 500px;
+    width: 100%;
+}
+
+.specification-car {
+    font-size: 20px;
+}
+
+.specification {
+    border-bottom: 1px solid #000000;
+    font-size: 16px;
+}
+
+.specification:last-child {
+    border-bottom: none;
+}
+
+.car-price {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.price-car {
+    font-size: 20px;
+    margin-bottom: 50px;
+}
+
+/* ==================================================
+car/create_car.html
+================================================== */
+
+.new-car {
+    font-size: 24px;
+    margin: 30px;
+    text-align: center;
+}
+
+.car-create {
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+    margin: 0 auto;
+    max-width: 330px;
+    width: 100%;
+    text-align: left;
+}
+
+.create-car {
+    background-color: #FF8000;
+    border: none;
+    color: white;
+    font-family: "Archivo Black", sans-serif;
+    font-size: 20px;
+    margin: 0 auto;
+    margin-bottom: 100px;
+    padding: 10px;
+    text-align: center;
+}
+
+/* ==================================================
+car/modify_car.html
+================================================== */
+
+.update-car {
+    font-size: 24px;
+    margin: 30px;
+    text-align: center;
+}
+
+.car-modify {
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+    margin: 0 auto;
+    max-width: 330px;
+    width: 100%;
     text-align: left;
 }
 
 .modify-car {
     background-color: #FF8000;
+    border: none;
     color: white;
-    margin-top: 30px;
+    font-family: "Archivo Black", sans-serif;
+    font-size: 20px;
+    margin: 0 auto;
+    margin-bottom: 100px;
     padding: 10px;
-    position: relative;
-    right: 10px;
-    text-decoration: none;
+    text-align: center;
+}
+
+/* ==================================================
+car/delete_car.html
+================================================== */
+
+.remove-car {
+    font-size: 24px;
+    margin: 30px;
+    text-align: center;
+}
+
+.car-delete {
+    display: flex;
+    flex-direction: row;
+    font-size: 16px;
+    margin: 0 auto;
+    max-width: 330px;
+    width: 100%;
+    text-align: left;
 }
 
 .delete-car {
     background-color: #FF8000;
-    color: white;
-    margin-top: 30px;
-    padding: 10px;
-    position: relative;
-    left: 10px;
-    text-decoration: none;
-}
-
-.specification-car {
-    border-bottom: 2px solid #FF8000;
-    max-width: 450px;
-    width: 100%;
-}
-
-.new-car {
-    margin-left: 520px;
-    text-align: left;
-}
-
-.create {
-    background-color: #FF8000;
     border: none;
     color: white;
-    position: relative;
-    top: 10px;
+    font-family: "Archivo Black", sans-serif;
+    font-size: 20px;
+    margin: 0 auto;
+    margin-bottom: 100px;
     padding: 10px;
-}
-
-.car-modify {
-    margin-left: 520px;
-    text-align: left;
-}
-
-.modify {
-    background-color: #FF8000;
-    border: none;
-    color: white;
-    padding: 10px;
-    position: relative;
-    top: 10px;
-}
-
-.car-delete {
-    margin-left: 520px;
-    text-align: left;
-}
-
-.delete {
-    background-color: #FF8000;
-    border: none;
-    color: white;
-    padding: 10px;
-    position: relative;
-    top: 10px;
-    left: 100px;
+    text-align: center;
 }

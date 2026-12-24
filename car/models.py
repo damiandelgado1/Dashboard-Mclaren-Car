@@ -1,6 +1,5 @@
 from django.db import models
 
-
 # Data and Specifications of the Car
 class Car(models.Model):
     brand = models.CharField(max_length=50, verbose_name="Marca del Auto")

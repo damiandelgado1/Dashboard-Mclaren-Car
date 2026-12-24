@@ -8,26 +8,36 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{% static 'css/style.css' %}">
-    <title> Dashboard de Mclaren </title>
+    <title> Dashboard Mclaren </title>
 </head>
 <body>
     <!-- Name of Dashboard and Action to Create Car -->
     <header>
-        {% comment %} <img src=""> {% endcomment %}
+        <div class="dashboard-header">
+            {% include '_includes/header.html' %}
 
-        <nav>
+            <img src="{% static 'img/logo-mclaren.png' %}" width="200" class="dashboard-logo">
+        </div>
+
+
+        <nav class="search-cars">
             <div class="car-search">
-                <label> BUSCAR AUTO A LA VENTA </label> <br>
-                <input type="text" class="search-car"> <button class="search"> Buscar </button>
+                <label for="search-car"> BUSCAR AUTO A LA VENTA </label>
+
+                <div class="search-container">
+                    <input type="text" id="search-car" class="search-car">
+
+                    <button type="submit" class="search"> Buscar </button>
+                </div>
             </div>
 
-            <a href="{% url 'car:create_car' %}" class="create-car"> NUEVO AUTO A LA VENTA </a>
+            <a href="{% url 'car:create_car' %}" class="car-new"> NUEVO AUTO A LA VENTA </a>
         </nav>
     </header>
 
     <main class="display-car">
 
-        <h3> AUTOS A LA VENTA </h3>
+        <h1> AUTOS A LA VENTA </h1>
 
         {% include 'car/list_car.html' %}
     </main>

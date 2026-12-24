@@ -8,14 +8,14 @@ from .models import Car
 class ListCar(ListView):
     model = Car
     template_name = "car/list_car.html"
-    context_object_name = "cars"
+    context_objects_name = "cars"
 
 
 # Show detail a Car in the Dashboard
 class DetailCar(DetailView):
     model = Car
     template_name = "car/detail_car.html"
-    context_object_name = "car"
+    context_objects_name = "car"
 
 
 # Create new Car in the Dashboard

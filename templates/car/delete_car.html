@@ -3,12 +3,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
+<title> Eliminar Auto {{ car.brand }} {{ car.model }} </title>
 
-
-<h3> ELIMINAR AUTO </h3>
+<h1 class="remove-car"> ELIMINAR AUTO {{ car.brand }} {{ car.model }} </h1>
 
 <form action="" method="POST" class="car-delete">
     {% csrf_token %}
 
-    <button class="delete"> ELIMINAR AUTO </button>
+    <button class="delete-car"> ELIMINAR AUTO </button>
 </form>
