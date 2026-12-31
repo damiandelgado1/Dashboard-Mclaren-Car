@@ -10,12 +10,16 @@
 <form action="" method="POST" class="car-modify">
     {% csrf_token %}
 
-    <label for="{{ form.stock.id_for_label }}"> STOCK </label> <br>
-    {{ form.stock }}
+    <div>
+        <label for="{{ form.stock.id_for_label }}"> STOCK </label> <br>
+        {{ form.stock }}
+    </div>
     <br>
 
-    <label for="{{ form.price.id_for_label }}"> PRECIO </label> <br>
-    {{ form.price }}
+    <div>
+        <label for="{{ form.price.id_for_label }}"> PRECIO </label> <br>
+        {{ form.price }}
+    </div>
     <br>
 
     <button class="modify-car"> MODIFICAR AUTO </button>

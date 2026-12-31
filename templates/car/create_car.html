@@ -10,52 +10,76 @@
 <form action="" method="POST" class="car-create">
     {% csrf_token %}
 
-    <label for="{{ form.brand.id_for_label }}"> Marca del Auto </label> <br>
-    {{ form.brand }}
+    <div>
+        <label for="{{ form.brand.id_for_label }}"> Marca del Auto </label> <br>
+        {{ form.brand }}
+    </div>
     <br>
 
-    <label for="{{ form.model.id_for_label }}"> Modelo del Auto </label> <br>
-    {{ form.model }}
+    <div>
+        <label for="{{ form.model.id_for_label }}"> Modelo del Auto </label> <br>
+        {{ form.model }}
+    </div>
     <br>
 
-    <label for="{{ form.description.id_for_label }}"> Descripcion </label> <br>
-    {{ form.description }}
+    <div>
+        <label for="{{ form.description.id_for_label }}"> Descripcion </label> <br>
+        {{ form.description }}
+    </div>
     <br>
 
-    <label for="{{ form.motor.id_for_label }}"> Motor </label> <br>
-    {{ form.motor }}
+    <div>
+        <label for="{{ form.motor.id_for_label }}"> Motor </label> <br>
+        {{ form.motor }}
+    </div>
     <br>
 
-    <label for="{{ form.dimenssion.id_for_label }}"> Dimensiones </label> <br>
-    {{ form.dimenssion }}
+    <div>
+        <label for="{{ form.dimenssion.id_for_label }}"> Dimensiones </label> <br>
+        {{ form.dimenssion }}
+    </div>
     <br>
 
-    <label for="{{ form.weight.id_for_label }}"> Peso </label> <br>
-    {{ form.weight }}
+    <div>
+        <label for="{{ form.weight.id_for_label }}"> Peso </label> <br>
+        {{ form.weight }}
+    </div>
     <br>
 
-    <label for="{{ form.tank.id_for_label }}"> Maletero </label> <br>
-    {{ form.tank }}
+    <div>
+        <label for="{{ form.tank.id_for_label }}"> Maletero </label> <br>
+        {{ form.tank }}
+    </div>
     <br>
 
-    <label for="{{ form.consumption.id_for_label }}"> Consumo </label> <br>
-    {{ form.consumption }}
+    <div>
+        <label for="{{ form.consumption.id_for_label }}"> Consumo </label> <br>
+        {{ form.consumption }}
+    </div>
     <br>
 
-    <label for="{{ form.external_color.id_for_label }}"> Color Externo </label> <br>
-    {{ form.external_color }}
+    <div>
+        <label for="{{ form.external_color.id_for_label }}"> Color Externo </label> <br>
+        {{ form.external_color }}
+    </div>
     <br>
 
-    <label for="{{ form.internal_color.id_for_label }}"> Color Interno </label> <br>
-    {{ form.internal_color }}
+    <div>
+        <label for="{{ form.internal_color.id_for_label }}"> Color Interno </label> <br>
+        {{ form.internal_color }}
+    </div>
     <br>
 
-    <label for="{{ form.stock.id_for_label }}"> Stock </label> <br>
-    {{ form.stock }}
+    <div>
+        <label for="{{ form.stock.id_for_label }}"> Stock </label> <br>
+        {{ form.stock }}
+    </div>
     <br>
 
-    <label for="{{ form.price.id_for_label }}"> Precio </label> <br>
-    {{ form.price }}
+    <div>
+        <label for="{{ form.price.id_for_label }}"> Precio </label> <br>
+        {{ form.price }}
+    </div>
     <br>
 
     <button class="create-car"> CREAR AUTO </button>

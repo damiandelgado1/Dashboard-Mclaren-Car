@@ -31,25 +31,6 @@ body {
     height: auto;
 }
 
-@media (max-width: 600px) {
-    .dashboard-header {
-        grid-template-columns: 1fr;
-        gap: 20px;
-        justify-content: center;
-    }
-
-    .dashboard-title {
-        grid-column: 1;
-        font-size: 24px;
-        justify-self: center;
-    }
-
-    .dashboard-logo {
-        grid-column: 1;
-        width: 150px;
-    }
-}
-
 .back-home {
     display: flex;
     justify-content: flex-start;
@@ -107,18 +88,6 @@ home/home.html
     cursor: pointer;
 }
 
-@media (max-width: 500px) {
-    .car-search {
-        margin: 20px;
-        width: 100%;
-    }
-
-    .search {
-        font-size: 16px;
-        padding: 5px 10px;
-    }
-}
-
 .car-new {
     align-items: center;
     background-color: #FF8000;
@@ -142,14 +111,16 @@ car/list_car.html
 }
 
 .cars {
+    align-items: center;
     box-sizing: border-box;
-    display: grid;
-    grid-template-columns: repeat(3, 300px);
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
     gap: 30px;
-    justify-content: center;
+    justify-content: flex-start;
     margin: 30px auto 50px;
     margin-bottom: 50px;
-    max-width: 1080px;
+    max-width: 1060px;
     width: 100%;
     padding: 20px;
 }
@@ -168,20 +139,6 @@ car/list_car.html
 
 .car:hover {
     border: 2px solid #FF8000;
-}
-
-/* Dos columnas */
-@media (max-width: 1060px) {
-    .cars {
-        grid-template-columns: repeat(2, 320px);
-    }
-}
-
-/* Una columna */
-@media (max-width: 730px) {
-    .cars {
-        grid-template-columns: minmax(0, 320px);
-    }
 }
 
 .name-car {
@@ -225,13 +182,6 @@ car/detail_car.html
     gap: 15px;
     justify-content: center;
     margin: 30px;
-}
-
-@media (max-width: 600px) {
-    .manage-car {
-        flex-direction: column;
-        align-items: center;
-    }
 }
 
 .car-update {
@@ -318,8 +268,10 @@ car/create_car.html
     background-color: #FF8000;
     border: none;
     color: white;
+    display: flex;
     font-family: "Archivo Black", sans-serif;
     font-size: 20px;
+    justify-content: center;
     margin: 0 auto;
     margin-bottom: 100px;
     padding: 10px;
@@ -341,7 +293,7 @@ car/modify_car.html
     flex-direction: column;
     font-size: 16px;
     margin: 0 auto;
-    max-width: 330px;
+    max-width: 220px;
     width: 100%;
     text-align: left;
 }
@@ -350,8 +302,10 @@ car/modify_car.html
     background-color: #FF8000;
     border: none;
     color: white;
+    display: flex;
     font-family: "Archivo Black", sans-serif;
     font-size: 20px;
+    justify-content: center;
     margin: 0 auto;
     margin-bottom: 100px;
     padding: 10px;
@@ -373,7 +327,7 @@ car/delete_car.html
     flex-direction: row;
     font-size: 16px;
     margin: 0 auto;
-    max-width: 330px;
+    max-width: 220px;
     width: 100%;
     text-align: left;
 }
@@ -382,8 +336,10 @@ car/delete_car.html
     background-color: #FF8000;
     border: none;
     color: white;
+    display: flex;
     font-family: "Archivo Black", sans-serif;
     font-size: 20px;
+    justify-content: center;
     margin: 0 auto;
     margin-bottom: 100px;
     padding: 10px;
